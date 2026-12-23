@@ -374,27 +374,6 @@ footer a:hover {
 
 /* Responsive */
 /* Postpartum LTBI Support page */
-.page-header-sub {
-  margin-top: 10px;
-  font-size: 1.15rem;
-  opacity: 0.9;
-}
-
-.steps-list,
-.items-list {
-  margin: 0 0 20px 1.4em;
-  color: var(--text-light);
-}
-
-.steps-list li,
-.items-list li {
-  margin-bottom: 10px;
-}
-
-.steps-list strong {
-  color: var(--navy);
-}
-
 .flyer-links {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -454,9 +433,52 @@ footer a:hover {
   content: '\2212';
 }
 
-.faq details p {
-  padding: 0 20px 16px;
-  margin-bottom: 0;
+.faq-answer {
+  padding: 0 20px 6px;
+  color: var(--text-light);
+}
+
+.faq-answer p,
+.faq-answer ul,
+.faq-answer ol,
+.faq-answer table {
+  margin-bottom: 14px;
+}
+
+.faq-answer ul,
+.faq-answer ol {
+  padding-left: 1.4em;
+}
+
+.faq-answer li {
+  margin-bottom: 8px;
+}
+
+.faq-answer strong {
+  color: var(--text);
+}
+
+.faq-answer table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.faq-answer th,
+.faq-answer td {
+  padding: 10px;
+  border: 1px solid #e5e5e5;
+  text-align: left;
+  vertical-align: top;
+}
+
+.faq-answer th {
+  color: var(--navy);
+}
+
+.page-disclaimer {
+  margin-top: 30px;
+  font-size: 0.9rem;
+  color: var(--text-light);
 }
 
 @media (max-width: 768px) {
@@ -497,5 +519,16 @@ footer a:hover {
 
   .page-header h1 {
     font-size: 2rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .faq-answer table {
+    font-size: 0.85rem;
+  }
+
+  .faq-answer th,
+  .faq-answer td {
+    padding: 8px 6px;
   }
 }
