@@ -395,6 +395,30 @@ footer a:hover {
   color: var(--navy);
 }
 
+.flyer-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.flyer-link {
+  display: block;
+  padding: 16px 20px;
+  background: var(--white);
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+}
+
+.flyer-link:hover {
+  border-color: var(--teal);
+}
+
+.flyer-link strong {
+  display: block;
+  color: var(--navy);
+  font-size: 1.15rem;
+}
+
 .faq details {
   border: 1px solid #e5e5e5;
   border-radius: 8px;
