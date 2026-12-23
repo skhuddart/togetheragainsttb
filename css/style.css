@@ -374,28 +374,48 @@ footer a:hover {
 
 /* Responsive */
 /* Postpartum LTBI Support page */
-.flyer-links {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 15px;
-}
-
-.flyer-link {
-  display: block;
-  padding: 16px 20px;
-  background: var(--white);
-  border: 1px solid #e5e5e5;
-  border-radius: 8px;
-}
-
-.flyer-link:hover {
-  border-color: var(--teal);
-}
-
-.flyer-link strong {
-  display: block;
-  color: var(--navy);
+.page-header-sub {
+  margin-top: 10px;
   font-size: 1.15rem;
+  opacity: 0.9;
+}
+
+.lang-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 20px;
+  background: var(--light-bg);
+}
+
+.lang-bar a {
+  padding: 8px 16px;
+  border: 1px solid var(--navy);
+  border-radius: 20px;
+  background: var(--white);
+}
+
+.lang-bar a:hover {
+  color: var(--navy);
+}
+
+.lang-bar a[aria-current] {
+  background: var(--navy);
+  color: var(--white);
+}
+
+.lang-panel {
+  scroll-margin-top: 200px;
+}
+
+.flyer-button {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.about-content .flyer-button a {
+  margin: 0;
 }
 
 .faq details {
@@ -522,13 +542,34 @@ footer a:hover {
   }
 }
 
+/* On phones, each row label sits on its own line above its two answers */
 @media (max-width: 600px) {
   .faq-answer table {
-    font-size: 0.85rem;
+    display: block;
+    font-size: 0.9rem;
+  }
+
+  .faq-answer thead,
+  .faq-answer tbody {
+    display: block;
+  }
+
+  .faq-answer tr {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .faq-answer thead td {
+    display: none;
+  }
+
+  .faq-answer th[scope="row"] {
+    grid-column: 1 / -1;
+    background: var(--light-bg);
   }
 
   .faq-answer th,
   .faq-answer td {
-    padding: 8px 6px;
+    padding: 8px;
   }
 }
